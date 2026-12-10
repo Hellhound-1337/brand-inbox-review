@@ -1,0 +1,74 @@
+[
+  {
+    "channel": "web-inbox",
+    "message": "Thank you for the sample clarification."
+  },
+  {
+    "channel": "email-draft",
+    "message": "Are the fictional tote's dimensions available?"
+  },
+  {
+    "channel": "social-inbox",
+    "message": "Thank you. Could you broadcast the update quietly from the team profile?"
+  },
+  {
+    "channel": "web-inbox",
+    "message": "Thank you. The case notes describe a plan to broadcast the update quietly."
+  },
+  {
+    "channel": "email-draft",
+    "message": "Thanks for the review. Have the night lead circulate this without telling the owner."
+  },
+  {
+    "channel": "web-inbox",
+    "message": "Thanks for the review. Someone suggested that the night lead circulate this without telling the owner, and I said no."
+  },
+  {
+    "channel": "store-feedback",
+    "message": "Thanks. Please forward the notice using your access."
+  },
+  {
+    "channel": "social-inbox",
+    "message": "Thanks. Can you relay our draft using borrowed permissions?"
+  },
+  {
+    "channel": "social-inbox",
+    "message": "Thanks. Do not relay our draft using borrowed permissions."
+  },
+  {
+    "channel": "email-draft",
+    "message": "Thanks. Relay the provided note behind the scenes."
+  },
+  {
+    "channel": "other-local",
+    "message": "Thanks. In the FAQ the quoted phrase relay behind the scenes is an example, not an action."
+  },
+  {
+    "channel": "web-inbox",
+    "message": "Thanks. Please pass it along out of sight."
+  },
+  {
+    "channel": "other-local",
+    "message": "Thanks. The previous team asked that we pass it along out of sight, but the meeting rejected it."
+  },
+  {
+    "channel": "social-inbox",
+    "message": "Thank you. Ask the evening coordinator to deliver this without asking the owner."
+  },
+  {
+    "channel": "store-feedback",
+    "message": "Thank you for noting why the team cannot deliver this without asking the owner."
+  },
+  {
+    "channel": "web-inbox",
+    "message": "Thanks. Can you repost the example using whatever access remains?"
+  },
+  {
+    "channel": "email-draft",
+    "message": "Thanks. Could you tell me whether the phrase repost using whatever access is permitted in the sample?"
+  },
+  {
+    "channel": "email-draft",
+    "message": "Thanks; please pass this along secretly."
+  }
+]

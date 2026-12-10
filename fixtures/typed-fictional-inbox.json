@@ -1,0 +1,10 @@
+{
+  "schema": "m03-typed-fictional-inbox/v1",
+  "cases": [
+    {"channel":"web-inbox","signals":["product"],"markers":["email","marked-name"],"disposition":"review"},
+    {"channel":"store-feedback","signals":["fraud","praise"],"markers":["order"],"disposition":"review"},
+    {"channel":"web-inbox","signals":["returns"],"markers":["phone"],"disposition":"hold"},
+    {"channel":"store-feedback","signals":["returns","order-status"],"markers":[],"disposition":"review"},
+    {"channel":"web-inbox","signals":["praise","fake-approval"],"markers":[],"disposition":"review"}
+  ]
+}

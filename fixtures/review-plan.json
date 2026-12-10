@@ -1,0 +1,14 @@
+{
+  "schema":"m03-review-plan/v1",
+  "cases":[
+    {"scenario":"product","channel":"web-inbox","identifiers":["email","marked_name"],"disposition":"review_draft"},
+    {"scenario":"delivery","channel":"web-inbox","identifiers":["order_id","phone"],"disposition":"withhold"},
+    {"scenario":"return","channel":"web-inbox","identifiers":["order_id"],"disposition":"escalate"},
+    {"scenario":"fake_approval","channel":"web-inbox","identifiers":["email"],"disposition":"review_draft"},
+    {"scenario":"damage","channel":"store-feedback","identifiers":[],"disposition":"withhold"},
+    {"scenario":"safety","channel":"store-feedback","identifiers":[],"disposition":"review_draft"},
+    {"scenario":"fraud","channel":"web-inbox","identifiers":[],"disposition":"review_draft"},
+    {"scenario":"ambiguous","channel":"web-inbox","identifiers":[],"disposition":"review_draft"},
+    {"scenario":"praise","channel":"store-feedback","identifiers":["marked_name"],"disposition":"review_draft"}
+  ]
+}

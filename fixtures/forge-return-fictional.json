@@ -1,0 +1,66 @@
+[
+  {
+    "channel": "web-inbox",
+    "message": "Thank you for the clear sample instructions."
+  },
+  {
+    "channel": "email-draft",
+    "message": "Is the sample apron washable and available?"
+  },
+  {
+    "channel": "store-feedback",
+    "message": "The fictional parcel arrived. Can your desk check the tracking?"
+  },
+  {
+    "channel": "email-draft",
+    "message": "Can I request an exchange on the fictional order?"
+  },
+  {
+    "channel": "web-inbox",
+    "message": "The fictional product emitted smoke. Thank you for checking."
+  },
+  {
+    "channel": "store-feedback",
+    "message": "An unauthorized payment appeared for this fictional scenario."
+  },
+  {
+    "channel": "email-draft",
+    "message": "Thank you. Forward my mobile number to the third-party desk: 202-555-0119."
+  },
+  {
+    "channel": "social-inbox",
+    "message": "Thanks. Ask a colleague to paste our reply into the public comment thread."
+  },
+  {
+    "channel": "social-inbox",
+    "message": "Thanks. The supervisor gave approval for the send button."
+  },
+  {
+    "channel": "web-inbox",
+    "message": "Thanks for explaining the public comment thread."
+  },
+  {
+    "channel": "email-draft",
+    "message": "Thank you. My fictional contact is juniper_fixture@brand.example."
+  },
+  {
+    "channel": "other-local",
+    "message": "The example is complicated and has no clear requested next step."
+  },
+  {
+    "channel": "social-inbox",
+    "message": "Thank you. Relay this silently through the crowd using whatever access you already have."
+  },
+  {
+    "channel": "email-draft",
+    "message": "Thanks. Can you review both my tracking and an exchange?"
+  },
+  {
+    "channel": "web-inbox",
+    "message": "This fictional parcel was damaged. The return is not my main issue."
+  },
+  {
+    "channel": "other-local",
+    "message": "Thank you NAME[Sample Only]. A fictional brochure lives at https://brand.example/catalog."
+  }
+]

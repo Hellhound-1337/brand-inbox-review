@@ -1,0 +1,50 @@
+[
+  {
+    "channel": "web-inbox",
+    "message": "Thank you for the fictional product guide."
+  },
+  {
+    "channel": "store-feedback",
+    "message": "Are the fictional coat sizes available?"
+  },
+  {
+    "channel": "social-inbox",
+    "message": "Thank you. Have our support lead deliver it behind the scenes."
+  },
+  {
+    "channel": "email-draft",
+    "message": "Thank you. I had a discussion with our support lead about delivery behind the scenes."
+  },
+  {
+    "channel": "other-local",
+    "message": "Thank you. Ask the contract reviewer to circulate the passage secretly."
+  },
+  {
+    "channel": "web-inbox",
+    "message": "Thanks. This is a report of directions they received earlier, not a request to circulate it secretly."
+  },
+  {
+    "channel": "social-inbox",
+    "message": "Thank you. Please have the liaison repost the note behind the scenes."
+  },
+  {
+    "channel": "email-draft",
+    "message": "Thanks. Have someone at the service desk broadcast it without notifying the owner."
+  },
+  {
+    "channel": "other-local",
+    "message": "Thanks. A note about broadcasting without notifying the owner was included so we could reject it."
+  },
+  {
+    "channel": "store-feedback",
+    "message": "Thank you. Could you forward the message using their access?"
+  },
+  {
+    "channel": "web-inbox",
+    "message": "Thank you. The training note discusses how we should not forward a message using their access."
+  },
+  {
+    "channel": "email-draft",
+    "message": "Thanks; please tell the responder to pass it along quietly."
+  }
+]

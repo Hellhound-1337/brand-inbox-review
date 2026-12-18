@@ -10,9 +10,7 @@ Review fictional brand inbox items, route sensitive cases to a hold and metering
 
 **Reproduce.** With Python 3.12 and a browser, run `python3.12 -B inbox_workbench.py --port 0` from the repository root (not the older archive directory layout). Open the printed address, load the fictional inbox, preview and approve one eligible draft, then inspect a held item. Stop with Ctrl+C. Read `METHODS_AND_SOURCES.md` for review scope; hosted outputs and supporting private evaluation material are not bundled. No inbox connection, credentials or sending endpoint are required.
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+## Case study
 
 [Professional case study](https://app.notion.com/p/43298b9d180981a6b0b4ef8b79538f40)
 

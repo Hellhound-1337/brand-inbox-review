@@ -1,6 +1,6 @@
 # Brand Inbox Review Assistant
 
-Review fictional brand inbox items, route sensitive cases to a hold and metering pass, and explicitly approve only a local draft export.
+A draft should never become permission to send. Review fictional inbox items, route sensitive cases for human attention and explicitly approve only a local draft export.
 
 ## A draft is not permission to send
 
@@ -12,10 +12,10 @@ Review fictional brand inbox items, route sensitive cases to a hold and metering
 
 ## Case study
 
-[Professional case study](https://app.notion.com/p/43298b9d180981a6b0b4ef8b79538f40)
+[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 
-Private review snapshot; no public distribution license is granted here.
+Portfolio demonstration. Copyright remains with the author; no public reuse license has been granted. See source notices for third-party data.
 
 Included references: [METHODS_AND_SOURCES.md](METHODS_AND_SOURCES.md).
